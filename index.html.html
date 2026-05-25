@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootcamp Desarrollo de Liderazgo Empresarial Integral - Finca Sacmucuy</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .font-brand {
+            font-family: 'Montserrat', sans-serif;
+        }
+        .bg-gradient-radial {
+            background: radial-gradient(circle at center, var(--tw-gradient-stops));
+        }
+    </style>
+</head>
+<body class="bg-slate-950 text-slate-100 antialiased selection:bg-teal-500 selection:text-slate-950">
+
+    <!-- TOP BAR DE URGENCIA -->
+    <div class="bg-gradient-to-r from-teal-600 to-emerald-600 text-slate-950 text-center py-2 px-4 text-xs font-bold uppercase tracking-widest sticky top-0 z-50 shadow-md">
+        <i class="fa-solid fa-fire-flame-curved animate-pulse mr-2"></i> ¡Últimos lugares disponibles! Cupo limitado para garantizar mentoría personalizada.
+    </div>
+
+    <!-- HERO SECTION -->
+    <header class="relative overflow-hidden bg-slate-950 pt-16 pb-24 border-b border-slate-900">
+        <!-- Elementos decorativos de fondo -->
+        <div class="absolute top-0 left-1/4 w-[600px] h-[600px] bg-teal-500/10 rounded-full blur-[120px] -translate-x-1/2 -translate-y-1/2 pointer-events:none;"></div>
+        <div class="absolute bottom-0 right-1/4 w-[500px] h-[500px] bg-sky-500/10 rounded-full blur-[100px] translate-x-1/2 translate-y-1/2 pointer-events:none;"></div>
+
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
+            <!-- Navbar de Marca Corta -->
+            <div class="flex justify-between items-center mb-16">
+                <div class="flex items-center space-x-3">
+                    <div class="w-10 h-10 rounded-xl bg-gradient-to-tr from-teal-500 to-emerald-500 flex items-center justify-center shadow-lg shadow-teal-500/20">
+                        <i class="fa-solid fa-crown text-slate-950 text-lg"></i>
+                    </div>
+                    <div>
+                        <span class="text-sm font-black tracking-tight text-white block font-brand">SAC MUCUY</span>
+                        <span class="text-[9px] font-bold text-teal-400 uppercase tracking-widest block">Centro de Evolución</span>
+                    </div>
+                </div>
+                <div>
+                    <a href="#registro" class="border border-teal-500/30 bg-teal-500/10 hover:bg-teal-500/20 text-teal-300 font-bold px-4 py-2 rounded-lg text-xs tracking-wide transition uppercase">
+                        Asegurar Lugar
+                    </a>
+                </div>
+            </div>
+
+            <!-- Contenido Hero -->
+            <div class="text-center max-w-4xl mx-auto">
+                <span class="bg-slate-900 text-teal-400 border border-slate-800 text-xs font-extrabold px-4 py-1.5 rounded-full uppercase tracking-widest inline-flex items-center gap-2 mb-6">
+                    <span class="w-2 h-2 rounded-full bg-teal-400 animate-ping"></span> Bootcamp de Inmersión Total
+                </span>
+                
+                <h1 class="font-brand font-black text-4xl sm:text-5xl md:text-6xl text-white leading-[1.1] tracking-tight uppercase">
+                    Desarrollo de Liderazgo<br>
+                    <span class="bg-clip-text text-transparent bg-gradient-to-r from-teal-400 via-emerald-400 to-sky-400">
+                        Empresarial Integral
+                    </span>
+                </h1>
+                
+                <p class="font-brand font-semibold text-lg sm:text-xl md:text-2xl text-slate-300 italic mt-6 max-w-2xl mx-auto">
+                    “De Empresario Operativo a Líder Estratégico”
+                </p>
+
+                <!-- Puntos de dolor / Gancho de Venta -->
+                <div class="mt-12 bg-slate-900/60 backdrop-blur-md border border-slate-800 p-8 rounded-3xl max-w-3xl mx-auto text-left shadow-2xl">
+                    <h3 class="text-teal-400 font-brand font-black text-sm uppercase tracking-wider mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-circle-exclamation"></i> ¿Tu empresa depende al 100% de ti para funcionar?
+                    </h3>
+                    <p class="text-base sm:text-lg text-slate-200 leading-relaxed font-medium">
+                        Deje de apagar incendios y conviértase en el líder estratégico que su empresa necesita. Nuestro programa intensivo le brinda mentoría práctica y herramientas técnicas para profesionalizar su negocio. Logre el escalamiento que busca, cree un legado sólido y mida su éxito con resultados reales en un entorno único diseñado para el enfoque absoluto.
+                    </p>
+                </div>
+
+                <!-- CTAs Principales -->
+                <div class="mt-10 flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <a href="#registro" class="w-full sm:w-auto bg-gradient-to-r from-teal-500 to-emerald-500 hover:from-teal-400 hover:to-emerald-400 text-slate-950 font-black text-base px-8 py-4 rounded-xl shadow-xl shadow-teal-500/15 transition transform hover:-translate-y-0.5 uppercase tracking-wide">
+                        Quiero Profesionalizar Mi PYME
+                    </a>
+                    <a href="#programa" class="w-full sm:w-auto bg-slate-900 hover:bg-slate-850 text-slate-200 border border-slate-800 font-bold text-base px-8 py-4 rounded-xl transition flex items-center justify-center gap-2">
+                        <span>Ver Arquitectura del Programa</span>
+                        <i class="fa-solid fa-arrow-down text-sm text-slate-400"></i>
+                    </a>
+                </div>
+
+                <!-- Info Rápida -->
+                <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-6 pt-10 border-t border-slate-900 text-left">
+                    <div class="flex items-start space-x-3">
+                        <i class="fa-solid fa-calendar-check text-teal-400 text-xl mt-1"></i>
+                        <div>
+                            <h4 class="text-xs text-slate-400 font-bold uppercase tracking-wider">Fecha Próxima</h4>
+                            <p class="text-sm font-bold text-white mt-0.5">27 y 28 de Junio 2026</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <i class="fa-solid fa-tree text-teal-400 text-xl mt-1"></i>
+                        <div>
+                            <h4 class="text-xs text-slate-400 font-bold uppercase tracking-wider">Ubicación / Sede</h4>
+                            <p class="text-sm font-bold text-white mt-0.5">Finca Sacmucuy, Yucatán</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <i class="fa-solid fa-shield-halved text-teal-400 text-xl mt-1"></i>
+                        <div>
+                            <h4 class="text-xs text-slate-400 font-bold uppercase tracking-wider">Garantía</h4>
+                            <p class="text-sm font-bold text-white mt-0.5">100% Práctico y Aplicable</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start space-x-3">
+                        <i class="fa-solid fa-credit-card text-teal-400 text-xl mt-1"></i>
+                        <div>
+                            <h4 class="text-xs text-slate-400 font-bold uppercase tracking-wider">Financiamiento</h4>
+                            <p class="text-sm font-bold text-white mt-0.5">Hasta 6 MSI con TDC</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECCIÓN EL MODELO: SER, HACER, TENER, TRASCENDER -->
+    <section id="modelo" class="py-20 bg-slate-900/40 relative">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-xs font-bold text-teal-400 uppercase tracking-widest">Fundamento Metodológico</h2>
+                <p class="font-brand font-black text-3xl sm:text-4xl text-white uppercase mt-2">
+                    El Modelo de Evolución Empresarial
+                </p>
+                <div class="w-16 h-1 bg-teal-500 mx-auto mt-4 rounded-full"></div>
+                <p class="text-slate-400 mt-4 text-base">
+                    No puedes escalar o expandir el negocio si primero no escalas al empresario. Nuestra arquitectura de transformación se divide en 4 pilares críticos:
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <!-- SER -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl relative shadow-xl hover:border-teal-500/30 transition">
+                    <div class="w-12 h-12 rounded-xl bg-teal-500/10 flex items-center justify-center text-teal-400 mb-6 font-brand font-black text-lg">01</div>
+                    <h3 class="font-brand font-bold text-xl text-white mb-2 uppercase tracking-tight">SER</h3>
+                    <p class="text-xs text-teal-400 font-bold uppercase tracking-wider mb-3">Mentalidad y Liderazgo</p>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Transformación de la visión del dueño. Desarrollo de competencias de liderazgo transformacional para romper el techo operativo de la organización.
+                    </p>
+                </div>
+                <!-- HACER -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl relative shadow-xl hover:border-teal-500/30 transition">
+                    <div class="w-12 h-12 rounded-xl bg-teal-500/10 flex items-center justify-center text-teal-400 mb-6 font-brand font-black text-lg">02</div>
+                    <h3 class="font-brand font-bold text-xl text-white mb-2 uppercase tracking-tight">HACER</h3>
+                    <p class="text-xs text-teal-400 font-bold uppercase tracking-wider mb-3">Gestión y Ejecución</p>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Implementación de macroprocesos estructurados, mapeo de procesos críticos y delegación inteligente de responsabilidades mediante sistemas replicables.
+                    </p>
+                </div>
+                <!-- TENER -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl relative shadow-xl hover:border-teal-500/30 transition">
+                    <div class="w-12 h-12 rounded-xl bg-teal-500/10 flex items-center justify-center text-teal-400 mb-6 font-brand font-black text-lg">03</div>
+                    <h3 class="font-brand font-bold text-xl text-white mb-2 uppercase tracking-tight">TENER</h3>
+                    <p class="text-xs text-teal-400 font-bold uppercase tracking-wider mb-3">Resultados Financieros</p>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Toma de decisiones con base en datos reales. Diseño y monitoreo de un tablero básico de control de KPI's e indicadores de rentabilidad.
+                    </p>
+                </div>
+                <!-- TRASCENDER -->
+                <div class="bg-slate-900 border border-slate-800 p-6 rounded-2xl relative shadow-xl hover:border-teal-500/30 transition">
+                    <div class="w-12 h-12 rounded-xl bg-teal-500/10 flex items-center justify-center text-teal-400 mb-6 font-brand font-black text-lg">04</div>
+                    <h3 class="font-brand font-bold text-xl text-white mb-2 uppercase tracking-tight">TRASCENDER</h3>
+                    <p class="text-xs text-teal-400 font-bold uppercase tracking-wider mb-3">Legado Institucional</p>
+                    <p class="text-sm text-slate-400 leading-relaxed">
+                        Creación de una estructura institucional automatizada que permita el crecimiento constante, la expansión de sucursales y la trascendencia social.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ARQUITECTURA DEL PROGRAMA / FASES -->
+    <section id="programa" class="py-20 border-t border-slate-900">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6">
+            <div class="text-center mb-16">
+                <h2 class="text-xs font-bold text-teal-400 uppercase tracking-widest">Plan de Acción de 3 Fases</h2>
+                <p class="font-brand font-black text-3xl sm:text-4xl text-white uppercase mt-2">
+                    Estructura de la Inmersión Empresarial
+                </p>
+            </div>
+
+            <div class="space-y-8">
+                <!-- FASE I -->
+                <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row gap-6">
+                    <div class="md:w-1/3 shrink-0">
+                        <span class="text-xs font-bold text-teal-400 bg-teal-500/10 border border-teal-500/20 px-3 py-1 rounded-full uppercase">Fase Inicial</span>
+                        <h3 class="font-brand font-bold text-xl text-white uppercase mt-3">FASE I — El Ser y el Guiar</h3>
+                        <p class="text-xs text-slate-400 mt-1">Enfoque en Habilidades Blandas (Soft Skills)</p>
+                    </div>
+                    <div class="md:w-2/3 border-t md:border-t-0 md:border-l border-slate-800 pt-4 md:pt-0 md:pl-6">
+                        <ul class="space-y-3 text-sm text-slate-300">
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-teal-400 mt-1 text-xs"></i> <span><strong>Liderazgo inspirador y transformacional:</strong> Cómo guiar equipos hacia la autonomía corporativa.</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-teal-400 mt-1 text-xs"></i> <span><strong>Pensamiento estratégico:</strong> Métodos para salir del círculo operativo diario.</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-teal-400 mt-1 text-xs"></i> <span><strong>Gestión del cambio:</strong> Preparación mental del fundador para la institucionalización.</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- FASE II -->
+                <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row gap-6">
+                    <div class="md:w-1/3 shrink-0">
+                        <span class="text-xs font-bold text-sky-400 bg-sky-500/10 border border-sky-500/20 px-3 py-1 rounded-full uppercase">Fase Técnica</span>
+                        <h3 class="font-brand font-bold text-xl text-white uppercase mt-3">FASE II — El Negocio y el Control</h3>
+                        <p class="text-xs text-slate-400 mt-1">Enfoque Técnico y Herramientas Duras</p>
+                    </div>
+                    <div class="md:w-2/3 border-t md:border-t-0 md:border-l border-slate-800 pt-4 md:pt-0 md:pl-6">
+                        <ul class="space-y-3 text-sm text-slate-300">
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-sky-400 mt-1 text-xs"></i> <span><strong>Mapeo de Macroprocesos:</strong> Definición exacta de flujos operativos sin duplicar tareas.</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-sky-400 mt-1 text-xs"></i> <span><strong>Tableros de Control Metrológicos:</strong> Establecimiento ágil de KPI's fundamentales de rentabilidad.</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-sky-400 mt-1 text-xs"></i> <span><strong>Automatización e Inteligencia Artificial:</strong> Integración de herramientas modernas en ventas y operación.</span></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- FASE III -->
+                <div class="bg-slate-900/60 border border-slate-800/80 rounded-2xl p-6 sm:p-8 flex flex-col md:flex-row gap-6">
+                    <div class="md:w-1/3 shrink-0">
+                        <span class="text-xs font-bold text-emerald-400 bg-emerald-500/10 border border-emerald-500/20 px-3 py-1 rounded-full uppercase">Fase de Mentoría</span>
+                        <h3 class="font-brand font-bold text-xl text-white uppercase mt-3">FASE III — Aplicación y Mentoring</h3>
+                        <p class="text-xs text-slate-400 mt-1">Método del Caso y Aplicación Real Post-Evento</p>
+                    </div>
+                    <div class="md:w-2/3 border-t md:border-t-0 md:border-l border-slate-800 pt-4 md:pt-0 md:pl-6">
+                        <ul class="space-y-3 text-sm text-slate-300">
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-emerald-400 mt-1 text-xs"></i> <span><strong>Incubación de Mejora:</strong> El empresario selecciona un "Dolor Crónico" real de su negocio.</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-emerald-400 mt-1 text-xs"></i> <span><strong>Diseño de Intervención Guiado:</strong> Estructuración formal de la solución con acompañamiento directo.</span></li>
+                            <li class="flex items-start gap-2.5"><i class="fa-solid fa-circle-check text-emerald-400 mt-1 text-xs"></i> <span><strong>Sesiones de Seguimiento:</strong> 2 mentorías grupales virtuales y 1 sesión estratégica opcional 1:1.</span></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Caja de Herramientas de Regalo -->
+            <div class="mt-12 bg-gradient-to-br from-slate-900 to-slate-950 border border-slate-800 rounded-3xl p-6 sm:p-8 shadow-xl">
+                <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6">
+                    <div>
+                        <h4 class="text-amber-400 font-brand font-bold text-sm uppercase tracking-wider flex items-center gap-2">
+                            <i class="fa-solid fa-box-open"></i> Herramientas e Instrumentos Incluidos Listos Para Usar
+                        </h4>
+                        <p class="text-sm text-slate-400 mt-1">Simples, aplicables y sin tecnicismos innecesarios para tu negocio:</p>
+                        <div class="flex flex-wrap gap-2 mt-4">
+                            <span class="bg-slate-800 text-xs text-slate-300 px-3 py-1 rounded-lg border border-slate-700/60">Diagnóstico DISC de Personalidad</span>
+                            <span class="bg-slate-800 text-xs text-slate-300 px-3 py-1 rounded-lg border border-slate-700/60">Business Model Canvas Simplificado</span>
+                            <span class="bg-slate-800 text-xs text-slate-300 px-3 py-1 rounded-lg border border-slate-700/60">Modelo de Tablero KPI Organizacional</span>
+                            <span class="bg-slate-800 text-xs text-slate-300 px-3 py-1 rounded-lg border border-slate-700/60">Guía Práctica de Adopción de IA</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FACILITADOR EXPERTO (SIN FOTOGRAFÍA - ENFOQUE CREDENCIALES) -->
+    <section id="facilitador" class="py-20 bg-slate-900/30 border-t border-slate-900">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6">
+            <div class="bg-slate-900 border border-slate-800 rounded-3xl p-8 sm:p-10 shadow-2xl relative">
+                <div class="absolute -top-4 left-8 bg-teal-500 text-slate-950 text-xs font-black uppercase tracking-widest px-4 py-1 rounded-full shadow-md">
+                    Facilitador del Programa
+                </div>
+                
+                <div class="flex flex-col md:flex-row gap-8 items-start">
+                    <div class="w-14 h-14 rounded-2xl bg-teal-500/10 border border-teal-500/30 flex items-center justify-center text-teal-400 shrink-0 text-2xl">
+                        <i class="fa-solid fa-user-tie"></i>
+                    </div>
+                    <div>
+                        <h3 class="font-brand font-black text-2xl sm:text-3xl text-white uppercase tracking-tight">
+                            Mtro. Emilio Rafael Santiago Cortés
+                        </h3>
+                        <p class="text-teal-400 text-sm font-bold uppercase tracking-wider mt-1">
+                            Consultor Experto en Desarrollo Humano y Organizacional
+                        </p>
+                        
+                        <div class="w-12 h-0.5 bg-slate-800 my-4"></div>
+                        
+                        <p class="text-slate-300 text-base leading-relaxed">
+                            Especialista de amplia trayectoria enfocado en la consultoría de reestructuración empresarial, facilitación de procesos humanos de liderazgo, coaching de alta dirección y TeamBuilder corporativo. Su enfoque metodológico se caracteriza por eliminar la teoría densa y proveer herramientas dinámicas, digeribles y con un impacto inmediato en la estructura organizativa de las pequeñas y medianas empresas.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SEDE NATURALEZA Y UBICACIÓN -->
+    <section id="sede" class="py-20 border-t border-slate-900 bg-slate-900/10">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                
+                <!-- Detalles de Conexión con Naturaleza -->
+                <div class="lg:col-span-6 space-y-6">
+                    <span class="text-xs font-bold text-emerald-400 uppercase tracking-widest block">Entorno de Enfoque Radical</span>
+                    <h2 class="font-brand font-black text-3xl sm:text-4xl text-white uppercase leading-tight">
+                        Finca Sacmucuy<br>
+                        <span class="text-teal-400 font-medium font-sans italic text-2xl sm:text-3xl">Colonia Yucatán, Tizimín</span>
+                    </h2>
+                    <p class="text-slate-300 leading-relaxed text-base">
+                        El bootcamp se desarrolla de forma estratégica inmerso en la naturaleza de Finca Sacmucuy. Romper con el ruido de la ciudad y el día a día operativo de tu oficina te permitirá adquirir una claridad mental absoluta para rediseñar tu modelo de negocio.
+                    </p>
+                    <div class="bg-slate-900/60 p-5 rounded-2xl border border-slate-800 space-y-3">
+                        <div class="flex items-center gap-3 text-sm text-slate-300">
+                            <i class="fa-solid fa-bed text-teal-400 text-base shrink-0 w-5"></i>
+                            <span><strong>Alojamiento en Cabañas Compartidas:</strong> Incluido en tu inversión.</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-sm text-slate-300">
+                            <i class="fa-solid fa-utensils text-teal-400 text-base shrink-0 w-5"></i>
+                            <span><strong>Alimentos Completos:</strong> Servicio gastronómico regional premium incluido.</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-sm text-slate-400 text-xs italic">
+                            <i class="fa-solid fa-circle-info text-rose-400 text-sm shrink-0 w-5"></i>
+                            <span>* El traslado o transporte hacia la Finca corre por cuenta de cada participante.</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Mapa Rutero de Cómo Llegar -->
+                <div class="lg:col-span-6 bg-slate-900 border border-slate-800 p-6 rounded-3xl shadow-2xl">
+                    <h3 class="font-brand font-bold text-lg text-white mb-4 uppercase tracking-tight flex items-center gap-2">
+                        <i class="fa-solid fa-route text-teal-400"></i> Mapa e Instrucciones de Ruta
+                    </h3>
+                    
+                    <!-- Simulación de Mapa Gráfico Limpio -->
+                    <div class="bg-slate-950 rounded-2xl p-4 border border-slate-850 relative overflow-hidden mb-4">
+                        <div class="flex justify-between items-center bg-slate-900/80 px-4 py-2 rounded-xl text-xs mb-4">
+                            <span class="font-bold text-slate-300">Ruta Recomendada (17 min apróx.)</span>
+                            <span class="text-teal-400 font-bold"><i class="fa-solid fa-car"></i> Todo Asfalto</span>
+                        </div>
+                        
+                        <!-- Representación Visual del Camino -->
+                        <div class="py-6 px-4 flex flex-col justify-between h-48 relative">
+                            <!-- Línea del camino -->
+                            <div class="absolute top-1/2 left-8 right-8 h-1 bg-slate-800 -translate-y-1/2 rounded-full"></div>
+                            <div class="absolute top-1/2 left-8 w-1/2 h-1 bg-gradient-to-r from-teal-500 to-sky-500 -translate-y-1/2 rounded-full"></div>
+                            
+                            <!-- Puntos Clave -->
+                            <div class="flex justify-between items-center relative z-10 w-full">
+                                <div class="bg-slate-900 border border-slate-700 px-3 py-1.5 rounded-lg flex items-center gap-2">
+                                    <span class="w-2 h-2 rounded-full bg-sky-400"></span>
+                                    <div class="text-left">
+                                        <p class="text-[10px] text-slate-400 font-bold uppercase">Inicio</p>
+                                        <p class="text-xs font-bold text-white">Tizimín, Yuc.</p>
+                                    </div>
+                                </div>
+                                
+                                <div class="bg-teal-500/10 border border-teal-500 px-3 py-1.5 rounded-lg flex items-center gap-2 shadow-lg shadow-teal-500/5">
+                                    <span class="w-2 h-2 rounded-full bg-teal-400 animate-pulse"></span>
+                                    <div class="text-left">
+                                        <p class="text-[10px] text-teal-400 font-bold uppercase">Destino</p>
+                                        <p class="text-xs font-bold text-white">Finca Sacmucuy</p>
+                                        <p class="text-[8px] text-slate-400">Colonia Yucatán</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <p class="text-xs text-slate-400 leading-relaxed">
+                        <i class="fa-solid fa-circle-nodes text-teal-400 mr-1"></i> La Finca se localiza estratégicamente en la zona de <strong>Colonia Yucatán</strong>. Al registrar tu lugar, nuestro equipo te enviará los datos cartográficos y coordenadas exactas para que tu navegación sea directa y sumamente sencilla.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- INVERSIÓN Y REGISTRO (FORMULARIO ALTO ENFOQUE DE VENTA) -->
+    <section id="registro" class="py-20 bg-gradient-to-b from-slate-950 to-slate-900 border-t border-slate-900 relative">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-stretch">
+                
+                <!-- Columna Detalles Comerciales -->
+                <div class="lg:col-span-5 flex flex-col justify-between">
+                    <div>
+                        <span class="bg-teal-500/10 text-teal-300 border border-teal-500/20 text-xs font-extrabold px-3 py-1 rounded-full uppercase tracking-wider inline-block">
+                            Inversión Transparente
+                        </span>
+                        <h2 class="font-brand font-black text-3xl sm:text-4xl text-white uppercase mt-4 tracking-tight">
+                            Tu Boleto Hacia la Libertad Operativa
+                        </h2>
+                        <p class="text-slate-400 mt-4 text-sm leading-relaxed">
+                            No estás comprando un curso; estás adquiriendo el sistema de control institucional que te ahorrará cientos de miles de pesos en errores, rotación laboral y tiempo perdido apagando incendios operativos.
+                        </p>
+                    </div>
+
+                    <!-- Cuadro de Precio Fijo -->
+                    <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 my-6 shadow-xl relative overflow-hidden">
+                        <div class="absolute top-0 right-0 bg-amber-500/10 text-amber-400 font-bold text-[10px] uppercase px-3 py-1 rounded-bl-xl border-l border-b border-slate-800">
+                            Precio Fijo Oficial
+                        </div>
+                        <p class="text-xs font-bold text-slate-400 uppercase tracking-wider">Inversión por Participante:</p>
+                        <div class="flex items-baseline space-x-2 mt-2">
+                            <span class="font-brand font-black text-4xl text-white tracking-tight">$4,000.00</span>
+                            <span class="text-xs text-teal-400 font-bold uppercase">+ IVA</span>
+                        </div>
+                        <div class="w-full h-px bg-slate-800 my-4"></div>
+                        <p class="text-xs text-amber-400 font-bold flex items-center gap-2">
+                            <i class="fa-solid fa-credit-card"></i> Financiamiento Disponible: 6 Meses Sin Intereses con TDC
+                        </p>
+                    </div>
+
+                    <!-- Convenio Especial CANACO -->
+                    <div class="bg-slate-900/40 border border-slate-850 rounded-xl p-4 flex items-center gap-3">
+                        <div class="w-10 h-10 bg-slate-800 rounded-lg flex items-center justify-center text-slate-300 text-lg font-bold">
+                            C
+                        </div>
+                        <p class="text-xs text-slate-400">
+                            ¿Eres afiliado o socio activo de la <strong>CANACO</strong>? Pregunta por el canal directo de soporte para aplicar tu descuento corporativo del convenio vigente.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Columna Formulario de Acción -->
+                <div class="lg:col-span-7">
+                    <div class="bg-slate-900 border border-slate-800 rounded-3xl p-6 sm:p-10 shadow-2xl relative">
+                        <h3 class="font-brand font-black text-xl sm:text-2xl text-white uppercase tracking-tight mb-2">
+                            Solicitar Registro de Lugar
+                        </h3>
+                        <p class="text-xs text-slate-400 mb-6">Completa tus datos para que un asesor valide disponibilidad de cabañas y envíe tu orden de pago.</p>
+                        
+                        <form class="space-y-4" onsubmit="event.preventDefault(); alert('¡Solicitud enviada! Nos comunicaremos contigo vía WhatsApp en los próximos minutos.');">
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-400 uppercase mb-1">Nombre Completo *</label>
+                                    <input type="text" required class="w-full bg-slate-950 border border-slate-800 rounded-xl p-3 text-sm text-white focus:outline-none focus:border-teal-500 transition" placeholder="Ej. Carlos Mendoza">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-400 uppercase mb-1">Nombre de tu Empresa / PYME *</label>
+                                    <input type="text" required class="w-full bg-slate-950 border border-slate-800 rounded-xl p-3 text-sm text-white focus:outline-none focus:border-teal-500 transition" placeholder="Ej. Distribuidora del Sureste">
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-400 uppercase mb-1">WhatsApp de Contacto *</label>
+                                    <input type="tel" required class="w-full bg-slate-950 border border-slate-800 rounded-xl p-3 text-sm text-white focus:outline-none focus:border-teal-500 transition" placeholder="Ej. 986 113 0076" value="986 113 0076">
+                                </div>
+                                <div>
+                                    <label class="block text-xs font-bold text-slate-400 uppercase mb-1">Email Corporativo *</label>
+                                    <input type="email" required class="w-full bg-slate-950 border border-slate-800 rounded-xl p-3 text-sm text-white focus:outline-none focus:border-teal-500 transition" placeholder="Ej. director@miempresa.com" value="reloj.digital@gmail.com">
+                                </div>
+                            </div>
+
+                            <div>
+                                <label class="block text-xs font-bold text-slate-400 uppercase mb-1">¿Cuál es el principal dolor u obstáculo actual en tu negocio?</label>
+                                <textarea class="w-full bg-slate-950 border border-slate-800 rounded-xl p-3 text-sm text-white focus:outline-none focus:border-teal-500 transition h-20 resize-none" placeholder="Ej. Todo depende de mí, no puedo delegar, falta de control en procesos..."></textarea>
+                            </div>
+
+                            <button type="submit" class="w-full bg-gradient-to-r from-teal-500 to-emerald-500 hover:from-teal-400 hover:to-emerald-400 text-slate-950 font-black text-base py-4 rounded-xl shadow-xl transition transform hover:-translate-y-0.5 uppercase tracking-wide mt-2">
+                                Enviar Solicitud y Reservar Espacio
+                            </button>
+
+                            <div class="flex items-center justify-center gap-4 text-xs text-slate-500 pt-4 border-t border-slate-850 mt-4">
+                                <span><i class="fa-solid fa-lock text-teal-500/60"></i> Datos 100% Protegidos</span>
+                                <span>•</span>
+                                <span>Atención Inmediata vía WA</span>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-slate-950 border-t border-slate-900 py-12 text-xs text-slate-500">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 flex flex-col md:flex-row justify-between items-center gap-6">
+            <div class="text-center md:text-left">
+                <p class="font-bold text-slate-400 uppercase tracking-wide">Programa de Desarrollo de Liderazgo Empresarial Integral</p>
+                <p class="mt-1">© 2026 Finca Sacmucuy. Todos los derechos reservados.</p>
+            </div>
+            <div class="flex gap-6 text-slate-400">
+                <a href="https://wa.me/529861130076" class="hover:text-teal-400 transition flex items-center gap-1.5"><i class="fa-brands fa-whatsapp text-emerald-500"></i> Soporte Alumnos</a>
+                <span class="text-slate-800">|</span>
+                <span class="text-slate-500">Tizimín - Colonia Yucatán, México.</span>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
